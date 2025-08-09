@@ -1,0 +1,32 @@
+Book Recommendation System 📚
+Name: ESSTHAR ANNAL J
+Company: Codsoft
+Domain: Artificial Intelligence
+ID: CS25RY93506
+Duration: 15-July-2025 to 15-August-2025
+
+🧠 Project Overview
+This project is a Python-based Recommendation System that suggests books to users based on their preferences. The system uses basic AI techniques to filter and recommend items from a dataset.
+
+🎯 Objective
+ 1.To develop a recommendation system that:
+ 2.Suggests books similar to a given input
+ 3.Uses AI/ML algorithms to improve recommendations
+ 4.Works efficiently with small or large datasets
+
+🛠 Technologies Used
+ 1.Python 3.x
+ 2.Pandas (for dataset handling)
+ 3.NumPy (for numerical operations)
+ 4.Scikit-learn (for similarity calculations)
+
+📌 Features
+ 1.Takes a book name as input and recommends similar books
+ 2.Uses cosine similarity or correlation for matching preferences
+ 3.Works with customizable datasets
+ 4.Fast and lightweight for quick results
+
+
+📇 Contact Info
+📧 Email: esstharannal82@gmail.com
+🔗 LinkedIn: linkedin.com/in/essthar-annal-a02102335
